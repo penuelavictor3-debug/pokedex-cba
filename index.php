@@ -52,22 +52,16 @@
 </head>
 
 <body>
-    <div class="contenedor">
-        <h1>Pokédex CBA</h1>
-        <p>Busca tu Pokémon favorito</p>
-
-        <form action="pokemon.php" method="GET">
-            <label for="pokemon">Nombre o ID del Pokémon:</label>
-
-            <input type="text" id="pokemon"
-                   name="pokemon"
-                   placeholder="Ej: pikachu o 25"
-                   required>
-
-            <button type="submit">Buscar Pokémon</button>
-        </form>
-
-        <a href="equipo.php">Ver mi equipo</a>
-    </div>
+    <h1>Pokédex CBA</h1>
+    
+    <form action="pokemon.php" method="GET">
+        <label>Nombre o ID del Pokémon:</label><br>
+        <input type="text" name="pokemon" placeholder="Ej: pikachu o 25" required>
+        <button type="submit">Buscar</button>
+    </form>
+    
+    <br>
+    <a href="equipo.php">Ver mi equipo</a>
+    <script src="js/app.js"></script>
 </body>
 </html>
