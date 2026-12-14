@@ -15,5 +15,6 @@
     
     <br>
     <a href="equipo.php">Ver mi equipo</a>
+    <script src="js/app.js"></script>
 </body>
 </html>
